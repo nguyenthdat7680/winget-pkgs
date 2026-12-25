@@ -1,0 +1,26 @@
+# Created with komac v2.11.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.9.0.schema.json
+
+PackageIdentifier: SonicVisualiser.SonicVisualiser
+PackageVersion: 5.2.3
+InstallerLocale: en-US
+Platform:
+- Windows.Desktop
+InstallerType: wix
+Scope: user
+ProductCode: '{8BACA26A-6C98-4736-BD3D-DD29A9BE164B}'
+ReleaseDate: 2026-12-15
+AppsAndFeaturesEntries:
+- ProductCode: '{8BACA26A-6C98-4736-BD3D-DD29A9BE164B}'
+  UpgradeCode: '{D476941E-65F3-4962-9E72-B40FAAE5DBD0}'
+InstallationMetadata:
+  DefaultInstallLocation: '%ProgramFiles%\Sonic Visualiser'
+Dependencies:
+  PackageDependencies:
+    - PackageIdentifier: Microsoft.VCRedist.2015+.x64
+Installers:
+- Architecture: x64
+  InstallerUrl: https://github.com/sonic-visualiser/sonic-visualiser/releases/download/sv_v5.2.3/sonic-visualiser-5.2.3-win64.msi
+  InstallerSha256: 56CA839C6DF94860FE654F4689B5468CE58F5763720B1289DCEF085662D79F57
+ManifestType: installer
+ManifestVersion: 1.9.0
