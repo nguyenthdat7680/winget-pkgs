@@ -1,0 +1,19 @@
+# Created by Anthelion using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: Ayideyia.GUI-for-SingBox
+PackageVersion: 1.30.0
+InstallerType: zip
+NestedInstallerType: portable
+NestedInstallerFiles:
+- RelativeFilePath: GUI.for.SingBox.exe
+ReleaseDate: 2026-12-25
+Installers:
+- Architecture: x64
+  InstallerUrl: https://github.com/GUI-for-Cores/GUI.for.SingBox/releases/download/v1.30.0/GUI.for.SingBox-windows-amd64.zip
+  InstallerSha256: 87EB5993574A4F1CD6A5618460F44020BAA46C6520AA4C6F1652A8E3FD157383
+- Architecture: arm64
+  InstallerUrl: https://github.com/GUI-for-Cores/GUI.for.SingBox/releases/download/v1.30.0/GUI.for.SingBox-windows-arm64.zip
+  InstallerSha256: 4CBE606F307DBDF8FC5839B0A68F47547D184E7CAD4212ECA068BC8AC9DF48A7
+ManifestType: installer
+ManifestVersion: 1.28.0
