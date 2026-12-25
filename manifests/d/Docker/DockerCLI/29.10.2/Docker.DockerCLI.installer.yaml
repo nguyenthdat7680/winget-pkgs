@@ -6,17 +6,15 @@ PackageVersion: 29.10.2
 InstallerType: zip
 NestedInstallerType: portable
 NestedInstallerFiles:
-- RelativeFilePath: docker\docker.exe
+- RelativeFilePath: bin\docker.exe
   PortableCommandAlias: docker
-- RelativeFilePath: docker\dockerd.exe
-  PortableCommandAlias: dockerd
 ReleaseDate: 2026-12-10
 Installers:
 - Architecture: x64
-  InstallerUrl: https://download.docker.com/win/static/stable/x86_64/docker-29.10.2.zip
-  InstallerSha256: 3438BFA948DBDC580C02D2F8679589A3FF18876192EE5EC999275B27A67B54BF
+  InstallerUrl: https://download.docker.com/win/static/stable/x86_64/docker-cli_29.10.2.zip
+  InstallerSha256: 2900A025F479ACBFED0CCFE5EF219ADA8A8EE166D204E773BAFA06C2CCB4A1BF
 - Architecture: arm64
-  InstallerUrl: https://download.docker.com/win/static/stable/aarch64/docker-29.10.2.zip
-  InstallerSha256: BF703309FA2AA543A3DAEF7F48803CDAE20499567FED6008891FAD8E5BAD565B
+  InstallerUrl: https://download.docker.com/win/static/stable/aarch64/docker-cli_29.10.2.zip
+  InstallerSha256: BD4B8072BF2D3E1193B7060561B86779A5E30C053B7C4C5AA5D6537811B720BB
 ManifestType: installer
 ManifestVersion: 1.28.0
