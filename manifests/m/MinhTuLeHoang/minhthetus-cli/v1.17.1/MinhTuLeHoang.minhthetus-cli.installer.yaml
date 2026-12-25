@@ -1,0 +1,20 @@
+# Created with WinGet Releaser using komac v2.17.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: MinhTuLeHoang.minhthetus-cli
+PackageVersion: v1.17.1
+InstallerType: zip
+NestedInstallerType: portable
+NestedInstallerFiles:
+- RelativeFilePath: minhthetus-cli.exe
+UpgradeBehavior: install
+ReleaseDate: 2026-12-25
+Installers:
+- Architecture: x64
+  InstallerUrl: https://github.com/MinhTuLeHoang/minhthetus-cli/releases/download/v1.17.1/minhthetus-cli-windows-amd64.zip
+  InstallerSha256: 6FA19BA5DDD2C2987F88D75F6D48317BFFBAC364332B93AF8D6580B157996FCA
+- Architecture: arm64
+  InstallerUrl: https://github.com/MinhTuLeHoang/minhthetus-cli/releases/download/v1.17.1/minhthetus-cli-windows-arm64.zip
+  InstallerSha256: 7911E16A6401278AAA1B76D64EB109145DF70345488965517920A78E6C7ED72A
+ManifestType: installer
+ManifestVersion: 1.28.0
