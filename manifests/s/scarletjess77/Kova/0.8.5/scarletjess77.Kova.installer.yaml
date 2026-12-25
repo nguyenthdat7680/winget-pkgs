@@ -1,0 +1,18 @@
+# Created using wingetcreate 1.28.1.0
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
+
+PackageIdentifier: scarletjess77.Kova
+PackageVersion: 0.8.5
+InstallerType: nullsoft
+Scope: machine
+UpgradeBehavior: install
+Protocols:
+- kova
+ElevationRequirement: elevatesSelf
+Installers:
+- Architecture: x64
+  InstallerUrl: https://github.com/KovaMD/Kova/releases/download/v0.8.5/Kova_0.8.5_x64-setup.exe
+  InstallerSha256: 71A43F1CB88787FA3EEC924E97A47A3EB645E8E277D0F4DC61C6CC70D00ED8E7
+ManifestType: installer
+ManifestVersion: 1.28.0
+ReleaseDate: 2026-12-12
