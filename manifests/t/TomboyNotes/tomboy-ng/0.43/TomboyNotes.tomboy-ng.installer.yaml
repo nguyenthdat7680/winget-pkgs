@@ -1,0 +1,16 @@
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.12.0.schema.json
+
+PackageIdentifier: TomboyNotes.tomboy-ng
+PackageVersion: "0.42"
+ReleaseDate: 2026-12-13
+InstallerType: inno
+Installers:
+- Architecture: x86
+  InstallerUrl: https://github.com/tomboy-notes/tomboy-ng/releases/download/v0.43/tomboy-ng-setup-0.43.exe
+  InstallerSha256: 019C3C55BE696C030B8029B2F769C6725353BC82564F37465DE8B8F0813CD07E
+FileExtensions:
+- md
+- note
+- txt
+ManifestType: installer
+ManifestVersion: 1.12.0
