@@ -1,0 +1,21 @@
+# Created with Komac v1.6.0
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.4.0.schema.json
+
+PackageIdentifier: Magefile.mage
+PackageVersion: 1.17.2
+InstallerLocale: en-US
+InstallerType: zip
+NestedInstallerType: portable
+NestedInstallerFiles:
+- RelativeFilePath: mage.exe
+  PortableCommandAlias: mage
+ReleaseDate: 2026-04-23
+Installers:
+- Architecture: x64
+  InstallerUrl: https://github.com/magefile/mage/releases/download/v1.17.2/mage_1.17.2_Windows-64bit.zip
+  InstallerSha256: 970BC6EFA76D6DC7285098A7033F4E6C83C18DC02F80548AE8DE8DC5586E0445
+- Architecture: arm64
+  InstallerUrl: https://github.com/magefile/mage/releases/download/v1.17.2/mage_1.17.2_Windows-ARM64.zip
+  InstallerSha256: EB58BE3A8D0ED96303B4F0F1EC921697FB3F4FAE5C4AA4242911254E8BA4F7B0
+ManifestType: installer
+ManifestVersion: 1.4.0
