@@ -1,0 +1,26 @@
+# Created with komac v2.11.2
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.9.0.schema.json
+
+PackageIdentifier: Stanford.Protege
+PackageVersion: 5.6.9
+PackageLocale: en-US
+Publisher: Stanford University
+PublisherUrl: https://protege.stanford.edu/
+PublisherSupportUrl: https://protege.stanford.edu/support.php
+PackageName: Protégé
+PackageUrl: https://protege.stanford.edu/
+License: BSD-2-Clause
+LicenseUrl: https://github.com/protegeproject/protege-distribution/blob/HEAD/LICENSE
+ShortDescription: Protege is a free, open-source ontology editor that supports the latest OWL 2.0 standard.
+Description: Protégé is supported by a strong community of academic, government, and corporate users, who use Protégé to build knowledge-based solutions in areas as diverse as biomedicine, e-commerce, and organizational modeling.
+Moniker: protege
+Tags:
+- data
+- otl
+- owl
+- rdf
+- semantic
+- ttl
+ReleaseNotesUrl: https://github.com/protegeproject/protege-distribution/releases/tag/protege-5.6.9
+ManifestType: defaultLocale
+ManifestVersion: 1.9.0
