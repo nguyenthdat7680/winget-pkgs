@@ -21,11 +21,6 @@ Tags:
 - player
 - spectrogram
 - spectrum
-ReleaseNotes: |-
-  Changes in Sonic Visualiser v5.2.1 (21 Mar 2025) since the previous release 5.2:
-  - Fix hang on exporting an image or SVG during interactive use
-  - Fix failure to highlight some points on mouse-over when using a
-    hi-dpi display
 ReleaseNotesUrl: https://github.com/sonic-visualiser/sonic-visualiser/releases/tag/sv_v5.2.3
 ManifestType: defaultLocale
 ManifestVersion: 1.9.0
