@@ -1,0 +1,24 @@
+# Created with WinGet Releaser using komac v2.16.0
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.12.0.schema.json
+
+PackageIdentifier: Stormix.DeadlockModManager
+PackageVersion: 2.3.0
+PackageLocale: en-US
+Publisher: Stormix
+PublisherUrl: https://github.com/Stormix
+PublisherSupportUrl: https://github.com/Stormix/deadlock-modmanager/issues
+Author: Anas Mazouni
+PackageName: Deadlock Mod Manager
+PackageUrl: https://github.com/Stormix/deadlock-modmanager
+License: GPL-3.0
+LicenseUrl: https://github.com/deadlock-mod-manager/deadlock-mod-manager/blob/HEAD/LICENSE.md
+ShortDescription: A mod manager for the Valve game Deadlock.
+Description: |
+  A mod manager for the Valve game Deadlock, built with Tauri, React, and TypeScript.
+Tags:
+- deadlock
+- mod-manager
+- valve
+ReleaseNotesUrl: https://github.com/deadlock-mod-manager/deadlock-mod-manager/releases/tag/v2.3.0
+ManifestType: defaultLocale
+ManifestVersion: 1.12.0
